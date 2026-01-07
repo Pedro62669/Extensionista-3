@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios Python - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.24.1/full/pyodide.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Exercícios Básicos de Python</h1>
+        </header>
+
+        <div class="exercises-container">
+            <!-- Exercício 1 -->
+            <div class="exercise-item">
+                <div class="exercise-header">
+                    <h2>Exercício 1: Hello World</h2>
+                </div>
+                <div class="exercise-content">
+                    <p><strong>Descrição:</strong> Crie um programa que imprima "Olá, Mundo!" na tela.</p>
+                    
+                    <div class="code-editor-section">
+                        <label class="editor-label">✏️ Escreva seu código aqui:</label>
+                        <textarea id="code1" class="code-editor" placeholder="# Seu código Python aqui&#10;print('Olá, Mundo!')"></textarea>
+                        <div class="editor-actions">
+                            <button class="btn-run" onclick="runCode('code1', 'output1', 'input1')">▶️ Executar</button>
+                            <button class="btn-clear" onclick="clearEditor('code1', 'output1')">🗑️ Limpar</button>
+                        </div>
+                        <div id="input1" class="input-section" style="display: none;">
+                            <label>Entrada (input):</label>
+                            <textarea id="inputValue1" class="input-editor" placeholder="Digite os valores de input aqui (um por linha)"></textarea>
+                        </div>
+                        <div id="output1" class="output-section"></div>
+                    </div>
+                    
+                    <button class="btn-show-solution" onclick="toggleSolution('solution1')">Ver Resolução</button>
+                    <div id="solution1" class="solution-code" style="display: none;">
+                        <pre><code>"""
+Exercício 1: Hello World
+Descrição: Crie um programa que imprima "Olá, Mundo!" na tela.
+"""
+
+print("Olá, Mundo!")</code></pre>
+                        <button class="btn-copy" onclick="copyToClipboard('solution1')">📋 Copiar Código</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exercício 2 -->
+            <div class="exercise-item">
+                <div class="exercise-header">
+                    <h2>Exercício 2: Calculadora Simples</h2>
+                </div>
+                <div class="exercise-content">
+                    <p><strong>Descrição:</strong> Crie um programa que receba dois números e realize as operações básicas (soma, subtração, multiplicação e divisão).</p>
+                    
+                    <div class="code-editor-section">
+                        <label class="editor-label">✏️ Escreva seu código aqui:</label>
+                        <textarea id="code2" class="code-editor" placeholder="# Seu código Python aqui"></textarea>
+                        <div class="editor-actions">
+                            <button class="btn-run" onclick="runCode('code2', 'output2', 'input2')">▶️ Executar</button>
+                            <button class="btn-clear" onclick="clearEditor('code2', 'output2')">🗑️ Limpar</button>
+                        </div>
+                        <div id="input2" class="input-section">
+                            <label>Entrada (input):</label>
+                            <textarea id="inputValue2" class="input-editor" placeholder="Digite os valores de input aqui (um por linha)&#10;Exemplo:&#10;10&#10;5"></textarea>
+                        </div>
+                        <div id="output2" class="output-section"></div>
+                    </div>
+                    
+                    <button class="btn-show-solution" onclick="toggleSolution('solution2')">Ver Resolução</button>
+                    <div id="solution2" class="solution-code" style="display: none;">
+                        <pre><code>"""
+Exercício 2: Calculadora Simples
+Descrição: Crie um programa que receba dois números e realize as operações básicas
+(soma, subtração, multiplicação e divisão).
+"""
+
+# Solicita os números ao usuário
+num1 = float(input("Digite o primeiro número: "))
+num2 = float(input("Digite o segundo número: "))
+
+# Realiza as operações
+soma = num1 + num2
+subtracao = num1 - num2
+multiplicacao = num1 * num2
+
+# Verifica se o segundo número é diferente de zero para divisão
+if num2 != 0:
+    divisao = num1 / num2
+else:
+    divisao = "Não é possível dividir por zero!"
+
+# Exibe os resultados
+print(f"\nResultados:")
+print(f"Soma: {soma}")
+print(f"Subtração: {subtracao}")
+print(f"Multiplicação: {multiplicacao}")
+print(f"Divisão: {divisao}")</code></pre>
+                        <button class="btn-copy" onclick="copyToClipboard('solution2')">📋 Copiar Código</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exercício 3 -->
+            <div class="exercise-item">
+                <div class="exercise-header">
+                    <h2>Exercício 3: Verificar Número Par</h2>
+                </div>
+                <div class="exercise-content">
+                    <p><strong>Descrição:</strong> Crie um programa que receba um número e verifique se ele é par ou ímpar.</p>
+                    
+                    <div class="code-editor-section">
+                        <label class="editor-label">✏️ Escreva seu código aqui:</label>
+                        <textarea id="code3" class="code-editor" placeholder="# Seu código Python aqui"></textarea>
+                        <div class="editor-actions">
+                            <button class="btn-run" onclick="runCode('code3', 'output3', 'input3')">▶️ Executar</button>
+                            <button class="btn-clear" onclick="clearEditor('code3', 'output3')">🗑️ Limpar</button>
+                        </div>
+                        <div id="input3" class="input-section">
+                            <label>Entrada (input):</label>
+                            <textarea id="inputValue3" class="input-editor" placeholder="Digite o número&#10;Exemplo: 15"></textarea>
+                        </div>
+                        <div id="output3" class="output-section"></div>
+                    </div>
+                    
+                    <button class="btn-show-solution" onclick="toggleSolution('solution3')">Ver Resolução</button>
+                    <div id="solution3" class="solution-code" style="display: none;">
+                        <pre><code>"""
+Exercício 3: Verificar Número Par
+Descrição: Crie um programa que receba um número e verifique se ele é par ou ímpar.
+"""
+
+# Solicita o número ao usuário
+numero = int(input("Digite um número: "))
+
+# Verifica se o número é par ou ímpar
+if numero % 2 == 0:
+    print(f"O número {numero} é PAR.")
+else:
+    print(f"O número {numero} é ÍMPAR.")</code></pre>
+                        <button class="btn-copy" onclick="copyToClipboard('solution3')">📋 Copiar Código</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exercício 4 -->
+            <div class="exercise-item">
+                <div class="exercise-header">
+                    <h2>Exercício 4: Lista de Números</h2>
+                </div>
+                <div class="exercise-content">
+                    <p><strong>Descrição:</strong> Crie um programa que armazene 5 números em uma lista e imprima o maior e o menor valor.</p>
+                    
+                    <div class="code-editor-section">
+                        <label class="editor-label">✏️ Escreva seu código aqui:</label>
+                        <textarea id="code4" class="code-editor" placeholder="# Seu código Python aqui"></textarea>
+                        <div class="editor-actions">
+                            <button class="btn-run" onclick="runCode('code4', 'output4', 'input4')">▶️ Executar</button>
+                            <button class="btn-clear" onclick="clearEditor('code4', 'output4')">🗑️ Limpar</button>
+                        </div>
+                        <div id="input4" class="input-section">
+                            <label>Entrada (input):</label>
+                            <textarea id="inputValue4" class="input-editor" placeholder="Digite os 5 números (um por linha)&#10;Exemplo:&#10;10&#10;5&#10;20&#10;15&#10;8"></textarea>
+                        </div>
+                        <div id="output4" class="output-section"></div>
+                    </div>
+                    
+                    <button class="btn-show-solution" onclick="toggleSolution('solution4')">Ver Resolução</button>
+                    <div id="solution4" class="solution-code" style="display: none;">
+                        <pre><code>"""
+Exercício 4: Lista de Números
+Descrição: Crie um programa que armazene 5 números em uma lista e imprima o maior e o menor valor.
+"""
+
+# Cria uma lista vazia
+numeros = []
+
+# Solicita 5 números ao usuário
+print("Digite 5 números:")
+for i in range(5):
+    numero = float(input(f"Número {i + 1}: "))
+    numeros.append(numero)
+
+# Encontra o maior e o menor valor
+maior = max(numeros)
+menor = min(numeros)
+
+# Exibe os resultados
+print(f"\nLista de números: {numeros}")
+print(f"Maior valor: {maior}")
+print(f"Menor valor: {menor}")</code></pre>
+                        <button class="btn-copy" onclick="copyToClipboard('solution4')">📋 Copiar Código</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exercício 5 -->
+            <div class="exercise-item">
+                <div class="exercise-header">
+                    <h2>Exercício 5: Contador de Vogais</h2>
+                </div>
+                <div class="exercise-content">
+                    <p><strong>Descrição:</strong> Crie um programa que receba uma palavra e conte quantas vogais ela possui.</p>
+                    
+                    <div class="code-editor-section">
+                        <label class="editor-label">✏️ Escreva seu código aqui:</label>
+                        <textarea id="code5" class="code-editor" placeholder="# Seu código Python aqui"></textarea>
+                        <div class="editor-actions">
+                            <button class="btn-run" onclick="runCode('code5', 'output5', 'input5')">▶️ Executar</button>
+                            <button class="btn-clear" onclick="clearEditor('code5', 'output5')">🗑️ Limpar</button>
+                        </div>
+                        <div id="input5" class="input-section">
+                            <label>Entrada (input):</label>
+                            <textarea id="inputValue5" class="input-editor" placeholder="Digite a palavra&#10;Exemplo: Python"></textarea>
+                        </div>
+                        <div id="output5" class="output-section"></div>
+                    </div>
+                    
+                    <button class="btn-show-solution" onclick="toggleSolution('solution5')">Ver Resolução</button>
+                    <div id="solution5" class="solution-code" style="display: none;">
+                        <pre><code>"""
+Exercício 5: Contador de Vogais
+Descrição: Crie um programa que receba uma palavra e conte quantas vogais ela possui.
+"""
+
+# Solicita a palavra ao usuário
+palavra = input("Digite uma palavra: ").lower()
+
+# Define as vogais
+vogais = "aeiouáàâãéêíóôõú"
+
+# Conta as vogais
+contador = 0
+for letra in palavra:
+    if letra in vogais:
+        contador += 1
+
+# Exibe o resultado
+print(f"A palavra '{palavra}' possui {contador} vogai(s).")</code></pre>
+                        <button class="btn-copy" onclick="copyToClipboard('solution5')">📋 Copiar Código</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <button class="btn-secondary" onclick="window.location.href='index.html'">Voltar</button>
+        </footer>
+    </div>
+
+    <script>
+        let pyodide = null;
+
+        // Inicializar Pyodide
+        async function initPyodide() {
+            if (!pyodide) {
+                // Usar a função global loadPyodide do script Pyodide
+                pyodide = await globalThis.loadPyodide({ indexURL: 'https://cdn.jsdelivr.net/pyodide/v0.24.1/full/' });
+                
+                // Inicializar variáveis globais para input
+                pyodide.runPython(`
+                    input_values = []
+                    input_index = 0
+                `);
+            }
+            return pyodide;
+        }
+
+        // Executar código Python
+        async function runCode(codeId, outputId, inputId) {
+            const code = document.getElementById(codeId).value;
+            const outputDiv = document.getElementById(outputId);
+            const inputDiv = document.getElementById(inputId);
+            
+            if (!code.trim()) {
+                outputDiv.innerHTML = '<div class="output-error">❌ Por favor, escreva algum código antes de executar.</div>';
+                return;
+            }
+
+            // Mostrar área de input se o código contém input()
+            if (code.includes('input(')) {
+                inputDiv.style.display = 'block';
+            } else {
+                inputDiv.style.display = 'none';
+            }
+
+            outputDiv.innerHTML = '<div class="output-loading">⏳ Executando código...</div>';
+
+            try {
+                await initPyodide();
+                
+                // Preparar inputs
+                const inputTextarea = document.getElementById('inputValue' + codeId.replace('code', ''));
+                let inputLines = [];
+                if (inputTextarea) {
+                    inputLines = inputTextarea.value.split('\n').map(line => line.trim()).filter(line => line);
+                }
+                
+                // Resetar e configurar input_values e input_index
+                pyodide.runPython(`
+                    input_values = ${JSON.stringify(inputLines)}
+                    input_index = 0
+                `);
+
+                // Configurar captura de output e mock de input
+                pyodide.runPython(`
+                    import sys
+                    from io import StringIO
+                    import builtins
+                    
+                    # Criar novo StringIO para capturar output
+                    output_buffer = StringIO()
+                    original_stdout = sys.stdout
+                    sys.stdout = output_buffer
+                    
+                    # Substituir input() builtin
+                    original_input = builtins.input
+                    
+                    def mock_input(prompt=''):
+                        global input_index, input_values
+                        # Escrever o prompt no buffer de saída
+                        if prompt:
+                            sys.stdout.write(str(prompt))
+                        # Pegar o valor dos inputs fornecidos
+                        if input_index < len(input_values):
+                            value = input_values[input_index]
+                            input_index += 1
+                            # Escrever o valor lido no output (simula o que aparece no terminal)
+                            sys.stdout.write(value + '\\n')
+                            return value
+                        else:
+                            # Se não houver mais inputs, retornar string vazia
+                            sys.stdout.write('\\n')
+                            return ""
+                    
+                    builtins.input = mock_input
+                `);
+
+                // Executar código
+                pyodide.runPython(code);
+
+                // Restaurar stdout e pegar output
+                const output = pyodide.runPython(`
+                    output_text = sys.stdout.getvalue()
+                    sys.stdout = original_stdout
+                    builtins.input = original_input
+                    output_text
+                `);
+                
+                if (output && output.trim()) {
+                    outputDiv.innerHTML = `<div class="output-success"><strong>Saída:</strong><pre>${escapeHtml(output)}</pre></div>`;
+                } else {
+                    outputDiv.innerHTML = '<div class="output-success">✅ Código executado com sucesso! (Sem saída)</div>';
+                }
+            } catch (error) {
+                // Restaurar stdout em caso de erro
+                try {
+                    pyodide.runPython(`
+                        try:
+                            sys.stdout = original_stdout
+                        except:
+                            pass
+                        try:
+                            builtins.input = original_input
+                        except:
+                            pass
+                    `);
+                } catch (e) {}
+                
+                const errorMsg = error.toString();
+                outputDiv.innerHTML = `<div class="output-error"><strong>Erro:</strong><pre>${escapeHtml(errorMsg)}</pre></div>`;
+            }
+        }
+
+        // Limpar editor e output
+        function clearEditor(codeId, outputId) {
+            document.getElementById(codeId).value = '';
+            document.getElementById(outputId).innerHTML = '';
+            const codeNum = codeId.replace('code', '');
+            const inputDiv = document.getElementById('input' + codeNum);
+            if (inputDiv) {
+                const inputTextarea = document.getElementById('inputValue' + codeNum);
+                if (inputTextarea) {
+                    inputTextarea.value = '';
+                }
+                inputDiv.style.display = 'none';
+            }
+        }
+
+        // Escapar HTML para segurança
+        function escapeHtml(text) {
+            const map = {
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#039;'
+            };
+            return text.replace(/[&<>"']/g, m => map[m]);
+        }
+
+        function toggleSolution(solutionId) {
+            const solution = document.getElementById(solutionId);
+            if (solution.style.display === 'none') {
+                solution.style.display = 'block';
+            } else {
+                solution.style.display = 'none';
+            }
+        }
+
+        function copyToClipboard(solutionId) {
+            const solution = document.getElementById(solutionId);
+            const code = solution.querySelector('code').textContent;
+            
+            navigator.clipboard.writeText(code).then(function() {
+                const btn = solution.querySelector('.btn-copy');
+                const originalText = btn.textContent;
+                btn.textContent = '✅ Copiado!';
+                btn.style.background = '#28a745';
+                
+                setTimeout(function() {
+                    btn.textContent = originalText;
+                    btn.style.background = '#17a2b8';
+                }, 2000);
+            }, function(err) {
+                alert('Erro ao copiar código. Tente selecionar e copiar manualmente.');
+            });
+        }
+
+        // Carregar Pyodide em background
+        window.onload = function() {
+            initPyodide().catch(err => {
+                console.error('Erro ao carregar Pyodide:', err);
+            });
+        }
+    </script>
+</body>
+</html>
